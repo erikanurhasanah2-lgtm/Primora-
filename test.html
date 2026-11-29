@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>PRIME ADVENTURE — Pengujian</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    #out { white-space: pre-wrap; font: 13px/1.45 Consolas, monospace; background: #0b2a5b; color: #e6f5ff; padding: 1rem; border-radius: 12px; }
+    .sandbox { position: absolute; left: -9999px; top: 0; width: 900px; }
+  </style>
+</head>
+<body>
+  <h1>Pengujian Otomatis PRIME ADVENTURE</h1>
+  <p>Buka file ini di peramban. Hasil muncul di bawah (dan di judul tab).</p>
+  <pre id="out">Menjalankan pengujian…</pre>
+  <div class="sandbox">
+    <header id="topbar"></header><main id="view"><div id="boot"></div></main><nav id="bottomnav"></nav>
+    <div id="scratch"></div>
+  </div>
+
+  <script src="../js/core/math.js"></script>
+  <script src="../js/core/storage.js"></script>
+  <script src="../js/core/audio.js"></script>
+  <script src="../js/ui/dom.js"></script>
+  <script src="../js/ui/primo.js"></script>
+  <script src="../js/ui/effects.js"></script>
+  <script src="../js/core/game.js"></script>
+  <script src="../js/tasks/basic.js"></script>
+  <script src="../js/tasks/sieve.js"></script>
+  <script src="../js/tasks/factor.js"></script>
+  <script src="../js/tasks/primality.js"></script>
+  <script src="../js/content/world1.js"></script>
+  <script src="../js/content/world2.js"></script>
+  <script src="../js/content/world3.js"></script>
+  <script src="../js/content/world4.js"></script>
+  <script src="../js/content/world5.js"></script>
+  <script src="../js/content/evaluation.js"></script>
+  <script src="../js/pages/runner.js"></script>
+  <script src="../js/pages/auth.js"></script>
+  <script src="../js/pages/home.js"></script>
+  <script src="../js/pages/map.js"></script>
+  <script src="../js/pages/mission.js"></script>
+  <script src="../js/pages/evaluation.js"></script>
+  <script src="../js/pages/profile.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="test.js"></script>
+</body>
+</html>
