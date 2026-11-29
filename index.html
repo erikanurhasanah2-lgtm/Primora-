@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="PRIME ADVENTURE: Misi Penjelajah Bilangan — game edukasi teori bilangan untuk siswa SMP kelas VII–IX.">
+  <meta name="theme-color" content="#0b2a5b">
+  <title>PRIME ADVENTURE: Misi Penjelajah Bilangan</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar" class="topbar"></header>
+  <main id="view" class="view" tabindex="-1">
+    <div id="boot" class="boot">
+      <div class="boot-logo">PRIME ADVENTURE</div>
+      <div class="boot-sub">Memuat petualangan…</div>
+      <noscript><p>Aplikasi ini membutuhkan JavaScript. Aktifkan JavaScript di peramban Anda.</p></noscript>
+    </div>
+  </main>
+  <nav id="bottomnav" class="bottomnav" aria-label="Navigasi utama"></nav>
+
+  <!-- Inti -->
+  <script src="js/core/math.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/audio.js"></script>
+  <script src="js/ui/dom.js"></script>
+  <script src="js/ui/primo.js"></script>
+  <script src="js/ui/effects.js"></script>
+  <script src="js/core/game.js"></script>
+  <!-- Jenis soal & widget interaktif -->
+  <script src="js/tasks/basic.js"></script>
+  <script src="js/tasks/sieve.js"></script>
+  <script src="js/tasks/factor.js"></script>
+  <script src="js/tasks/primality.js"></script>
+  <!-- Konten 5 dunia + evaluasi -->
+  <script src="js/content/world1.js"></script>
+  <script src="js/content/world2.js"></script>
+  <script src="js/content/world3.js"></script>
+  <script src="js/content/world4.js"></script>
+  <script src="js/content/world5.js"></script>
+  <script src="js/content/evaluation.js"></script>
+  <!-- Halaman -->
+  <script src="js/pages/runner.js"></script>
+  <script src="js/pages/auth.js"></script>
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/map.js"></script>
+  <script src="js/pages/mission.js"></script>
+  <script src="js/pages/evaluation.js"></script>
+  <script src="js/pages/profile.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

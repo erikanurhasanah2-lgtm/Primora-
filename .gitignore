@@ -1,0 +1,32 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor (pengaturan pribadi)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+
+# Dependensi & hasil build (bila nanti memakai npm/bundler)
+node_modules/
+dist/
+build/
+.cache/
+
+# Rahasia & data pribadi — JANGAN diunggah
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+*-backup.json
+data-siswa*/
+exports/
+
+# Log
+*.log
+npm-debug.log*
