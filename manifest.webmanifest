@@ -1,0 +1,18 @@
+{
+  "name": "PRIME ADVENTURE: Misi Penjelajah Bilangan",
+  "short_name": "Prime Adventure",
+  "description": "Game edukasi petualangan teori bilangan untuk siswa SMP: bilangan prima, Saringan Eratosthenes, faktorisasi prima, Teorema Dasar Aritmatika, dan uji primalitas.",
+  "lang": "id",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eaf6ff",
+  "theme_color": "#0b2a5b",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

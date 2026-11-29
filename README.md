@@ -43,6 +43,14 @@ Setiap dunia memiliki materi (slide + animasi interaktif), misi utama berurutan,
 - **Profil**: statistik, dunia selesai, lencana, nilai evaluasi, riwayat permainan, logout, reset progres (dengan konfirmasi).
 - Responsif untuk laptop, tablet, dan HP; menghormati pengaturan *reduced motion*.
 
+## 📲 Memasang Aplikasi (PWA)
+
+Setelah dibuka dari alamat web (https), aplikasi bisa **dipasang** seperti aplikasi biasa dan tetap bisa dibuka **offline**:
+- **Android / laptop (Chrome, Edge):** tekan tombol **📲 Pasang Aplikasi** di aplikasi, atau menu ⋮ → *Instal aplikasi*.
+- **iPhone / iPad (Safari):** tombol *Bagikan* → *Tambah ke Layar Utama*.
+
+Pemasangan tidak berfungsi jika `index.html` dibuka langsung dari file (`file://`).
+
 ## 🛠️ Teknologi
 
 HTML5, CSS3, dan JavaScript murni (tanpa framework, tanpa proses build, tanpa dependensi).
